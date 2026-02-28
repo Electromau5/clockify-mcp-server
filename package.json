@@ -1,0 +1,25 @@
+{
+  "name": "clockify-mcp-server",
+  "version": "1.0.0",
+  "description": "Custom MCP server for Clockify timesheet automation",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": ["mcp", "clockify", "timesheet", "automation"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "node-fetch": "^2.7.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/node-fetch": "^2.6.12",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
